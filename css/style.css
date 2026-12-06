@@ -93,12 +93,13 @@ ul, ol {
    Header & Navigation
    ========================================================================== */
 .site-header {
-  background-color: var(--accent-dark);
+  background-color: #FFFFFF;
   position: sticky;
   top: 0;
   z-index: 100;
-  box-shadow: var(--shadow-md);
-  border-bottom: 3px solid var(--secondary);
+  box-shadow: 0 2px 10px rgba(17, 30, 66, 0.08);
+  border-bottom: 2px solid var(--primary-light);
+  border-top: 3px solid var(--primary);
 }
 
 .header-container {
@@ -121,7 +122,7 @@ ul, ol {
   width: 48px;
   height: 48px;
   object-fit: contain;
-  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.4));
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.15));
   transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
   flex-shrink: 0;
 }
@@ -131,7 +132,7 @@ ul, ol {
 }
 
 .logo-badge {
-  background: linear-gradient(135deg, var(--emblem-blue), var(--emblem-navy));
+  background: linear-gradient(135deg, var(--emblem-blue), var(--primary));
   border: 2px solid var(--secondary);
   color: #fff;
   font-weight: 900;
@@ -142,7 +143,7 @@ ul, ol {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
   flex-shrink: 0;
 }
 
@@ -152,7 +153,7 @@ ul, ol {
 }
 
 .club-name {
-  color: #FFFFFF;
+  color: var(--emblem-navy);
   font-weight: 800;
   font-size: 1.25rem;
   letter-spacing: 0.05em;
@@ -160,9 +161,9 @@ ul, ol {
 }
 
 .club-sub {
-  color: var(--secondary);
+  color: var(--emblem-blue);
   font-size: 0.75rem;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.03em;
 }
 
@@ -175,7 +176,7 @@ ul, ol {
 }
 
 .nav-link {
-  color: #FFFFFF;
+  color: var(--text-main);
   font-weight: 600;
   font-size: 0.95rem;
   padding: 8px 12px;
@@ -184,27 +185,28 @@ ul, ol {
 }
 
 .nav-link:hover, .nav-link.active {
-  color: var(--secondary);
-  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--primary);
+  background-color: var(--primary-light);
 }
 
 .nav-cta {
-  background-color: var(--secondary);
-  color: var(--accent-dark) !important;
+  background: linear-gradient(135deg, var(--secondary) 0%, var(--secondary-bright) 100%);
+  color: var(--emblem-navy-dark) !important;
   font-weight: 800;
   padding: 9px 20px;
   border-radius: 30px;
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  box-shadow: 0 2px 10px rgba(255, 222, 0, 0.4);
+  box-shadow: 0 2px 10px rgba(255, 222, 0, 0.45);
+  border: 1px solid rgba(230, 200, 0, 0.5);
   transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
 }
 
 .nav-cta:hover {
-  background-color: var(--secondary-hover);
+  background: var(--secondary-hover);
   transform: translateY(-2px);
-  box-shadow: 0 4px 14px rgba(255, 222, 0, 0.55);
+  box-shadow: 0 4px 14px rgba(255, 222, 0, 0.6);
 }
 
 /* Mobile Menu Toggle */
@@ -212,7 +214,7 @@ ul, ol {
   display: none;
   background: none;
   border: none;
-  color: #fff;
+  color: var(--emblem-navy);
   font-size: 1.6rem;
   cursor: pointer;
   padding: 6px;
@@ -222,11 +224,9 @@ ul, ol {
    Hero Section
    ========================================================================== */
 .hero-section {
-  background: 
-    linear-gradient(135deg, rgba(19, 62, 154, 0.88) 0%, rgba(22, 67, 144, 0.84) 40%, rgba(26, 86, 219, 0.8) 100%),
-    url('../images/team-huddle.jpg') center/cover no-repeat;
+  background: linear-gradient(135deg, #133E9A 0%, #164390 35%, #1A56DB 75%, #2563EB 100%);
   color: #FFFFFF;
-  padding: 68px 0 80px;
+  padding: 64px 0 76px;
   position: relative;
   overflow: hidden;
   border-bottom: 3px solid var(--secondary);
@@ -237,8 +237,8 @@ ul, ol {
   position: absolute;
   top: 0; left: 0; right: 0; bottom: 0;
   background: 
-    radial-gradient(circle at 85% 30%, rgba(255, 222, 0, 0.18) 0%, transparent 55%),
-    radial-gradient(circle at 15% 80%, rgba(22, 67, 144, 0.3) 0%, transparent 60%);
+    radial-gradient(circle at 85% 25%, rgba(255, 242, 14, 0.28) 0%, transparent 55%),
+    radial-gradient(circle at 10% 85%, rgba(59, 130, 246, 0.4) 0%, transparent 60%);
   pointer-events: none;
 }
 
@@ -278,8 +278,8 @@ ul, ol {
   width: 260px;
   height: 260px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 222, 0, 0.22) 0%, rgba(22, 67, 144, 0.1) 60%, transparent 75%);
-  filter: blur(12px);
+  background: radial-gradient(circle, rgba(255, 242, 14, 0.3) 0%, rgba(255, 255, 255, 0.15) 50%, transparent 75%);
+  filter: blur(14px);
   z-index: 1;
 }
 
@@ -288,7 +288,7 @@ ul, ol {
   height: auto;
   max-width: 100%;
   object-fit: contain;
-  filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.5));
+  filter: drop-shadow(0 12px 24px rgba(10, 25, 70, 0.45));
   position: relative;
   z-index: 2;
   animation: heroFloat 4s ease-in-out infinite alternate;
@@ -301,16 +301,18 @@ ul, ol {
 
 .hero-badge {
   display: inline-block;
-  background-color: var(--secondary);
-  color: var(--accent-dark);
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--secondary-bright);
+  border: 1px solid rgba(255, 242, 14, 0.5);
+  backdrop-filter: blur(6px);
   font-weight: 800;
   font-size: 0.85rem;
-  padding: 4px 14px;
+  padding: 5px 16px;
   border-radius: 20px;
   margin-bottom: 16px;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
 
 .hero-title {
@@ -322,15 +324,15 @@ ul, ol {
 }
 
 .hero-title span {
-  color: var(--secondary);
-  text-shadow: 0 2px 12px rgba(255, 222, 0, 0.25);
+  color: var(--secondary-bright);
+  text-shadow: 0 2px 14px rgba(255, 242, 14, 0.35);
 }
 
 .hero-desc {
   font-size: 1.1rem;
   line-height: 1.8;
   margin-bottom: 28px;
-  color: #E2E8F0;
+  color: #F8FAFC;
 }
 
 .hero-actions {
@@ -683,14 +685,14 @@ ul, ol {
    Call to Action (CTA) Box
    ========================================================================== */
 .cta-box {
-  background: linear-gradient(135deg, #0D1733 0%, var(--emblem-navy) 50%, var(--emblem-blue) 100%);
+  background: linear-gradient(135deg, #133E9A 0%, #164390 40%, #1A56DB 80%, #2563EB 100%);
   color: #FFFFFF;
   border-radius: var(--radius-lg);
-  padding: 44px 32px;
+  padding: 48px 32px;
   text-align: center;
   position: relative;
   overflow: hidden;
-  box-shadow: var(--shadow-lg);
+  box-shadow: 0 10px 30px rgba(22, 67, 144, 0.25);
   border-top: 4px solid var(--secondary);
 }
 
@@ -698,8 +700,8 @@ ul, ol {
   content: "";
   position: absolute;
   top: -50px; right: -50px;
-  width: 150px; height: 150px;
-  background-color: rgba(255, 222, 0, 0.15);
+  width: 180px; height: 180px;
+  background-color: rgba(255, 242, 14, 0.2);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -709,11 +711,12 @@ ul, ol {
   font-weight: 800;
   margin-bottom: 14px;
   color: #FFFFFF;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
 
 .cta-text {
   font-size: 1.05rem;
-  color: #E2E8F0;
+  color: #F8FAFC;
   max-width: 680px;
   margin: 0 auto 28px;
   line-height: 1.8;
@@ -723,10 +726,10 @@ ul, ol {
    Footer
    ========================================================================== */
 .site-footer {
-  background-color: #0D1733;
-  color: #94A3B8;
+  background: linear-gradient(180deg, #192856 0%, #121E42 100%);
+  color: #CBD5E1;
   padding: 48px 0 24px;
-  border-top: 3px solid var(--emblem-blue);
+  border-top: 3px solid var(--primary);
   margin-top: 60px;
 }
 
@@ -762,6 +765,7 @@ ul, ol {
 .footer-brand p {
   font-size: 0.9rem;
   line-height: 1.7;
+  color: #E2E8F0;
 }
 
 .footer-heading {
@@ -781,31 +785,42 @@ ul, ol {
 }
 
 .footer-links a {
-  color: #CBD5E1;
+  color: #E2E8F0;
   font-size: 0.9rem;
   transition: color 0.2s;
 }
 
 .footer-links a:hover {
-  color: var(--secondary);
+  color: var(--secondary-bright);
 }
 
 .footer-bottom {
   text-align: center;
   padding-top: 24px;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
   font-size: 0.85rem;
+  color: #94A3B8;
 }
 
 /* ==========================================================================
    Page Specific Details & Content Sections
    ========================================================================== */
 .page-header {
-  background: linear-gradient(135deg, #0D1733 0%, var(--emblem-navy) 50%, var(--emblem-blue) 100%);
+  background: linear-gradient(135deg, #133E9A 0%, #164390 40%, #1A56DB 80%, #2563EB 100%);
   color: #FFFFFF;
   padding: 44px 0;
   text-align: center;
   border-bottom: 3px solid var(--secondary);
+  position: relative;
+  overflow: hidden;
+}
+
+.page-header::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(circle at 80% 30%, rgba(255, 242, 14, 0.2) 0%, transparent 60%);
+  pointer-events: none;
 }
 
 .page-header h1 {
@@ -816,9 +831,9 @@ ul, ol {
 }
 
 .page-header p {
-  color: var(--secondary);
+  color: var(--secondary-bright);
   font-size: 0.95rem;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -966,107 +981,6 @@ ul, ol {
   margin-bottom: 8px;
 }
 
-/* Photos & Media Components */
-.photo-card {
-  background-color: #FFFFFF;
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  border: 1px solid var(--border-color);
-  box-shadow: var(--shadow-sm);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.photo-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-md);
-}
-
-.photo-card-img {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-  display: block;
-}
-
-.photo-card-body {
-  padding: 18px 20px;
-}
-
-.photo-card-title {
-  font-size: 1.1rem;
-  font-weight: 800;
-  color: var(--emblem-navy);
-  margin-bottom: 6px;
-}
-
-.photo-card-desc {
-  font-size: 0.9rem;
-  color: var(--text-muted);
-  line-height: 1.6;
-}
-
-.feature-media-block {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 32px;
-  align-items: center;
-  background-color: #FFFFFF;
-  border-radius: var(--radius-md);
-  padding: 28px;
-  border: 1px solid var(--border-color);
-  box-shadow: var(--shadow-sm);
-  margin-bottom: 28px;
-}
-
-.feature-media-block.reverse {
-  grid-template-columns: 1fr 1fr;
-}
-
-.feature-media-visual {
-  position: relative;
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  box-shadow: var(--shadow-md);
-  border: 3px solid #FFFFFF;
-}
-
-.feature-media-img {
-  width: 100%;
-  height: 260px;
-  object-fit: cover;
-  transition: transform 0.4s ease;
-}
-
-.feature-media-block:hover .feature-media-img {
-  transform: scale(1.03);
-}
-
-.feature-media-caption {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  background: linear-gradient(0deg, rgba(17, 30, 66, 0.85) 0%, transparent 100%);
-  color: #FFFFFF;
-  font-size: 0.82rem;
-  padding: 16px 14px 8px;
-  font-weight: 600;
-}
-
-.feature-media-content h3 {
-  font-size: 1.3rem;
-  font-weight: 800;
-  color: var(--emblem-navy);
-  margin-bottom: 12px;
-}
-
-.feature-media-content p {
-  font-size: 0.95rem;
-  color: var(--text-main);
-  line-height: 1.8;
-  margin-bottom: 14px;
-}
-
 /* Breadcrumbs */
 .breadcrumb a {
   color: var(--text-muted);
@@ -1151,21 +1065,6 @@ ul, ol {
     text-align: left;
   }
 
-  .feature-media-block,
-  .feature-media-block.reverse {
-    grid-template-columns: 1fr;
-    gap: 20px;
-    padding: 20px;
-  }
-
-  .feature-media-visual {
-    order: -1;
-  }
-
-  .feature-media-img {
-    height: 200px;
-  }
-
   .mobile-toggle {
     display: block;
   }
@@ -1176,12 +1075,13 @@ ul, ol {
     top: 100%;
     left: 0;
     right: 0;
-    background-color: var(--accent-dark);
+    background-color: #FFFFFF;
     flex-direction: column;
     padding: 20px;
     gap: 12px;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
-    border-bottom: 3px solid var(--secondary);
+    box-shadow: 0 10px 25px rgba(17, 30, 66, 0.15);
+    border-top: 1px solid var(--border-color);
+    border-bottom: 3px solid var(--primary);
   }
 
   .nav-menu.is-active {
@@ -1192,6 +1092,12 @@ ul, ol {
     width: 100%;
     text-align: center;
     padding: 12px;
+    color: var(--text-main);
+  }
+
+  .nav-link:hover, .nav-link.active {
+    color: var(--primary);
+    background-color: var(--primary-light);
   }
 
   .nav-cta {
