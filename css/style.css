@@ -1016,10 +1016,114 @@ ul, ol {
   margin-bottom: 6px;
 }
 
+.staff-data-source {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  margin-top: 6px;
+}
+
+.staff-roster-total {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  margin-top: 20px;
+}
+
+.staff-roster-total strong {
+  color: var(--primary);
+  font-size: 1.4rem;
+}
+
+.staff-roster-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.staff-roster-card {
+  background-color: var(--bg-light);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 16px 10px;
+  text-align: center;
+}
+
+.staff-roster-card h3 {
+  color: var(--accent-dark);
+  font-size: 1rem;
+}
+
+.staff-roster-count {
+  align-items: baseline;
+  color: var(--primary);
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  margin: 8px 0 2px;
+}
+
+.staff-roster-count strong {
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.staff-roster-cohort {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.staff-coach-group {
+  border-top: 1px solid var(--border-color);
+  margin-top: 24px;
+  padding-top: 20px;
+}
+
+.staff-coach-group h3 {
+  color: var(--accent-dark);
+  margin-bottom: 12px;
+}
+
+.staff-coach-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.staff-coach-card {
+  background-color: var(--bg-light);
+  border-left: 3px solid var(--primary);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+}
+
+.staff-coach-card h4 {
+  color: var(--primary);
+  font-size: 1.05rem;
+}
+
+.staff-coach-role {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+.staff-credential-list {
+  list-style: disc;
+  list-style-position: outside;
+  margin-top: 8px;
+  padding-left: 18px;
+}
+
+.staff-credential-list li {
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  margin-top: 3px;
+}
+
 /* ==========================================================================
    Responsive (Mobile & Tablet)
    ========================================================================== */
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .hero-grid {
     grid-template-columns: 1fr;
     text-align: center;
@@ -1063,6 +1167,10 @@ ul, ol {
 
   .emblem-feature-list {
     text-align: left;
+  }
+
+  .staff-roster-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .mobile-toggle {
@@ -1151,5 +1259,11 @@ ul, ol {
 
   .news-arrow {
     display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .staff-roster-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
