@@ -50,109 +50,110 @@
       <!-- Regular Practice Timetable -->
       <div class="content-block">
         <h2>曜日別の活動スケジュール</h2>
-        <p style="margin-bottom: 20px;">曜日・時間・場所は活動枠ごとに異なります。最新の一覧をご確認ください。</p>
+        <p class="schedule-intro">曜日ごとに、対象・活動時間・場所をまとめています。</p>
 
-        <div class="schedule-table-wrap">
-          <table class="schedule-table">
-            <thead>
-              <tr>
-                <th scope="col">学年・対象</th>
-                <th scope="col">曜日</th>
-                <th scope="col">活動時間</th>
-                <th scope="col">活動場所</th>
-              </tr>
-            </thead>
-            <tbody>
-              <!-- SCHEDULE_ROWS:START -->
+        <div class="schedule-days-grid">
+          <!-- SCHEDULE_DAYS:START -->
 
-              <tr>
-                <td>小学6年生</td>
-                <td>土曜日</td>
-                <td>8:30～12:00</td>
-                <td>2小グラウンド</td>
-              </tr>
-              <tr>
-                <td>小学5年生</td>
-                <td>水曜日</td>
-                <td>14:30～15:30</td>
-                <td>2小グラウンド</td>
-              </tr>
-              <tr>
-                <td>小学5年生</td>
-                <td>土曜日</td>
-                <td>8:30～12:00</td>
-                <td>2小グラウンド</td>
-              </tr>
-              <tr>
-                <td>小学4年生</td>
-                <td>水曜日</td>
-                <td>14:30～15:30</td>
-                <td>2小グラウンド</td>
-              </tr>
-              <tr>
-                <td>小学4年生</td>
-                <td>土曜日</td>
-                <td>13:30～17:00</td>
-                <td>2小グラウンド</td>
-              </tr>
-              <tr>
-                <td>小学3年生</td>
-                <td>土曜日</td>
-                <td>13:30～17:00</td>
-                <td>2小グラウンド</td>
-              </tr>
-              <tr>
-                <td>小学2年生</td>
-                <td>土曜日</td>
-                <td>13:30～17:00</td>
-                <td>2小グラウンド</td>
-              </tr>
-              <tr>
-                <td>小学1年生</td>
-                <td>土曜日</td>
-                <td>9:00～11:00</td>
-                <td>2小グラウンド</td>
-              </tr>
-              <tr>
-                <td>その他</td>
-                <td>土曜日</td>
-                <td>月2回ほど実施予定 時刻はお知らせなどでご確認ください</td>
-                <td>2小グラウンド</td>
-              </tr>
-              <tr>
-                <td>その他</td>
-                <td>土曜日</td>
-                <td>12:00～13:30</td>
-                <td>2小グラウンド</td>
-              </tr>
-              <tr>
-                <td>小学5年生</td>
-                <td>土曜日</td>
-                <td>13:00～17:00</td>
-                <td>日吉グラウンド</td>
-              </tr>
-              <!-- SCHEDULE_ROWS:END -->
-            </tbody>
-          </table>
+            <section class="schedule-day-card">
+              <h3 class="schedule-day-heading">水曜日</h3>
+              <ul class="schedule-session-list">
+              <li class="schedule-session">
+                <div class="schedule-session-heading">
+                  <span class="schedule-grade">小学5年生</span>
+                  <span class="schedule-time">14:30～15:30</span>
+                </div>
+                <p class="schedule-session-location"><span>場所</span>2小グラウンド</p>
+              </li>
+              <li class="schedule-session">
+                <div class="schedule-session-heading">
+                  <span class="schedule-grade">小学4年生</span>
+                  <span class="schedule-time">14:30～15:30</span>
+                </div>
+                <p class="schedule-session-location"><span>場所</span>2小グラウンド</p>
+              </li>
+              </ul>
+            </section>
+            <section class="schedule-day-card">
+              <h3 class="schedule-day-heading">土曜日</h3>
+              <ul class="schedule-session-list">
+              <li class="schedule-session">
+                <div class="schedule-session-heading">
+                  <span class="schedule-grade">小学6年生</span>
+                  <span class="schedule-time">8:30～12:00</span>
+                </div>
+                <p class="schedule-session-location"><span>場所</span>2小グラウンド</p>
+              </li>
+              <li class="schedule-session">
+                <div class="schedule-session-heading">
+                  <span class="schedule-grade">小学5年生</span>
+                  <span class="schedule-time">8:30～12:00</span>
+                </div>
+                <p class="schedule-session-location"><span>場所</span>2小グラウンド</p>
+              </li>
+              <li class="schedule-session">
+                <div class="schedule-session-heading">
+                  <span class="schedule-grade">小学4年生</span>
+                  <span class="schedule-time">13:30～17:00</span>
+                </div>
+                <p class="schedule-session-location"><span>場所</span>2小グラウンド</p>
+              </li>
+              <li class="schedule-session">
+                <div class="schedule-session-heading">
+                  <span class="schedule-grade">小学3年生</span>
+                  <span class="schedule-time">13:30～17:00</span>
+                </div>
+                <p class="schedule-session-location"><span>場所</span>2小グラウンド</p>
+              </li>
+              <li class="schedule-session">
+                <div class="schedule-session-heading">
+                  <span class="schedule-grade">小学2年生</span>
+                  <span class="schedule-time">13:30～17:00</span>
+                </div>
+                <p class="schedule-session-location"><span>場所</span>2小グラウンド</p>
+              </li>
+              <li class="schedule-session">
+                <div class="schedule-session-heading">
+                  <span class="schedule-grade">小学1年生</span>
+                  <span class="schedule-time">9:00～11:00</span>
+                </div>
+                <p class="schedule-session-location"><span>場所</span>2小グラウンド</p>
+              </li>
+              <li class="schedule-session">
+                <div class="schedule-session-heading">
+                  <span class="schedule-grade">幼児</span>
+                  <span class="schedule-time">月2回ほど実施予定 時刻はお知らせなどでご確認ください</span>
+                </div>
+                <p class="schedule-session-location"><span>場所</span>2小グラウンド</p>
+              </li>
+              <li class="schedule-session">
+                <div class="schedule-session-heading">
+                  <span class="schedule-grade">GK</span>
+                  <span class="schedule-time">12:00～13:30</span>
+                </div>
+                <p class="schedule-session-location"><span>場所</span>2小グラウンド</p>
+              </li>
+              </ul>
+            </section>
+            <section class="schedule-day-card">
+              <h3 class="schedule-day-heading">日曜日</h3>
+              <ul class="schedule-session-list">
+              <li class="schedule-session">
+                <div class="schedule-session-heading">
+                  <span class="schedule-grade">小学5年生</span>
+                  <span class="schedule-time">13:00～17:00</span>
+                </div>
+                <p class="schedule-session-location"><span>場所</span>日吉グラウンド</p>
+              </li>
+              </ul>
+            </section>
+          <!-- SCHEDULE_DAYS:END -->
         </div>
 
-        <div style="margin-top: 18px; padding: 14px; background: var(--bg-light); border-left: 4px solid var(--primary); font-size: 0.95rem;">
-          <strong>※ 注意事項・スケジュール変更について:</strong><br>
-          公式戦（都大会予選・市大会）、練習試合（TM）、グラウンド状況、天候（雨天・荒天・熱中症警戒アラート）により時間・場所が変更または中止となる場合があります。体験にお越しの際は、事前にご確認・ご連絡をお願いいたします。
-        </div>
-      </div>
-
-      <!-- Location Info -->
-      <div class="content-block">
-        <h2>活動場所</h2>
-        <p>活動場所は曜日・学年によって異なります。各活動枠の場所をご確認ください。</p>
-        <ul class="schedule-location-list">
-          <!-- SCHEDULE_LOCATIONS:START -->
-
-          <li>2小グラウンド</li>
-          <li>日吉グラウンド</li>
-          <!-- SCHEDULE_LOCATIONS:END -->
-        </ul>
+        <aside class="schedule-notice">
+          <strong>スケジュール変更について</strong>
+          <p>公式戦（都大会予選・市大会）、練習試合（TM）、グラウンド状況、天候（雨天・荒天・熱中症警戒アラート）により時間・場所が変更または中止となる場合があります。体験にお越しの際は、事前にご確認・ご連絡をお願いいたします。</p>
+        </aside>
       </div>
 
       <!-- CTA -->
