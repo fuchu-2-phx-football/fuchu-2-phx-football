@@ -1016,12 +1016,6 @@ ul, ol {
   margin-bottom: 6px;
 }
 
-.staff-data-source {
-  color: var(--text-muted);
-  font-size: 0.88rem;
-  margin-top: 6px;
-}
-
 .staff-roster-total {
   color: var(--text-muted);
   font-size: 1.05rem;
